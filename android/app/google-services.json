@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "247058624357",
+    "project_id": "learn-ecommerce-c2e82",
+    "storage_bucket": "learn-ecommerce-c2e82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247058624357:android:0e09d488371bedc4d2fb8c",
+        "android_client_info": {
+          "package_name": "com.example.ecommercebatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5-tbu4jb_YLq3UOfqjuO-aVlKQ8IUasE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
